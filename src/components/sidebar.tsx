@@ -8,7 +8,7 @@ type leftsideBarProp ={
 export default function Sidebar({isLeftbar, changeIsLeftbar}:leftsideBarProp) {
 const hideWidth = 'w-14.5'
 const closeSidebar = () => {
-  changeIsLeftbar(false);
+  changeIsLeftbar(true);
 }
 
     return (
