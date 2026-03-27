@@ -2,7 +2,7 @@ import ImgSearch from "./search";
 import SkeletonLoader from "./skeletonLoader";
 import { useQuery } from "@tanstack/react-query";
 import fetchImages from "../api/imgfetch";
-import { Children, useState } from "react";
+import { useState } from "react";
 import { Heart, X } from "lucide-react";
 import { createPortal } from 'react-dom';
 
